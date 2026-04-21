@@ -1,0 +1,312 @@
+    1  ls L
+    2  ls
+    3  pwd
+    4  cd
+    5  mkdir FASTQ
+    6  cd FASTQ
+    7  ls
+    8  cd FASTQ
+    9  ls
+   10  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/007/ERR2930217/ERR2930217_1.fastq.gz
+   11  wgetftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/007/ERR2930217/ERR2930217_2.fastq.gz
+   12  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/007/ERR2930217/ERR2930217_2.fastq.gz
+   13  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/008/ERR2930218/ERR2930218_1.fastq.gz
+   14  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/008/ERR2930218/ERR2930218_2.fastq.gz
+   15  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/009/ERR2930219/ERR2930219_1.fastq.gz
+   16  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/009/ERR2930219/ERR2930219_2.fastq.gz
+   17  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/000/ERR2930220/ERR2930220_1.fastq.gz
+   18  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/000/ERR2930220/ERR2930220_2.fastq.gz
+   19  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/001/ERR2930221/ERR2930221_1.fastq.gz
+   20  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/001/ERR2930221/ERR2930221_2.fastq.gz
+   21  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/002/ERR2930222/ERR2930222_1.fastq.gz
+   22  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR293/002/ERR2930222/ERR2930222_2.fastq.gz
+   23  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/062/ERR14226262/ERR14226262_1.fastq.gz
+   24  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/062/ERR14226262/ERR14226262_2.fastq.gz
+   25  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/063/ERR14226263/ERR14226263_1.fastq.gz
+   26  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/063/ERR14226263/ERR14226263_2.fastq.gz
+   27  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/064/ERR14226264/ERR14226264_1.fastq.gz
+   28  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/064/ERR14226264/ERR14226264_2.fastq.gz
+   29  ls -lh
+   30  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/065/ERR14226265/ERR14226265_1.fastq.gz
+   31  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/065/ERR14226265/ERR14226265_2.fastq.gz
+   32  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/066/ERR14226266/ERR14226266_1.fastq.gz
+   33  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/066/ERR14226266/ERR14226266_2.fastq.gz
+   34  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/067/ERR14226267/ERR14226267_1.fastq.gz
+   35  wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/ERR142/067/ERR14226267/ERR14226267_2.fastq.gz
+   36  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+   37  conda config --add channels bioconda
+   38  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+   39  ls
+   40  ls -h
+   41  chmod +x Miniconda3-latest-Linux-x86_64.sh.1
+   42  ls
+   43  ./miniconda
+   44  ./Miniconda3-latest-Linux-x86_64.sh.1 
+   45  ./Miniconda3-latest-Linux-x86_64.sh
+   46  chmod +x Miniconda3-latest-Linux-x86_64.sh.2
+   47  ./Miniconda3-latest-Linux-x86_64.sh.2
+   48  rm Mini*
+   49  ls
+   50  wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+   51  chmod +x Miniconda3-latest-Linux-x86_64.sh 
+   52  ./Miniconda3-latest-Linux-x86_64.sh 
+   53  conda install conda-forge::byobu==5.133
+   54  conda activate
+   55  ./Miniconda3-latest-Linux-x86_64.sh 
+   56  rm -rf miniconda3
+   57  ./Miniconda3-latest-Linux-x86_64.sh 
+   58  conda install conda-forge::byobu==5.133
+   59  byobu
+   60  conda env list
+   61  conda config --add channels defaults
+   62  conda config --add channels bioconda
+   63  conda config --add channels conda-forge
+   64  conda env list
+   65  conda create -n fastqc
+   66  conda activate fastqc
+   67  conda env list
+   68  conda install fastqc
+   69  fastqc --version
+   70  fastqc --help
+   71  ls -lh
+   72  fastqc -t 4 --noextract <fastq.gz file>
+   73  ls
+   74  ls -lh
+   75  ls
+   76  cd FASTQ
+   77  ls
+   78  fastqc 
+   79  fastqc -t 16 -no-extract *.gz
+   80  ls
+   81  cd
+   82  byobu
+   83  ssh laird
+   84  byobu
+   85  trimmomatic PE ERR14226263_1.fastq.gz ERR14226263_2.fastq.gz ERR14226263_trimmed_1.fastq.gz ERR14226263_unpaired_1.fastq.gz ERR14226263_trimmed_2.fastq.gz ERR14226263_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+   86  byobu
+   87  trimmomatic PE ERR14226263_1.fastq.gz ERR14226263_2.fastq.gz ERR14226263_trimmed_1.fastq.gz ERR14226263_unpaired_1.fastq.gz ERR14226263_trimmed_2.fastq.gz ERR14226263_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+   88  trimmomatic PE ERR14226264_1.fastq.gz ERR14226264_2.fastq.gz ERR14226264_trimmed_1.fastq.gz ERR14226264_unpaired_1.fastq.gz ERR14226264_trimmed_2.fastq.gz ERR14226264_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+   89  ls *.gz
+   90  ls
+   91  cd FASTQ
+   92  byobu
+   93  ls -lh
+   94  cd FASTQ
+   95  ls
+   96  trimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262_trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+   97  byobu
+   98  trimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262_trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+   99  trimmomatic PE ERR14226264_1.fastq.gz ERR14226264_2.fastq.gz ERR14226264_trimmed_1.fastq.gz ERR14226264_unpaired_1.fastq.gz ERR14226264_trimmed_2.fastq.gz ERR14226264_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  100  trimmomatic PE ERR2930217_1.fastq.gz ERR2930217_2.fastq.gz ERR2930217_trimmed_1.fastq.gz ERR2930217_unpaired_1.fastq.gz ERR2930217_trimmed_2.fastq.gz ERR2930217_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  101  trimmomatic PE ERR14226267_1.fastq.gz ERR14226267_2.fastq.gz ERR14226267_trimmed_1.fastq.gz ERR14226267_unpaired_1.fastq.gz ERR14226267_trimmed_2.fastq.gz ERR14226267_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  102   trimmomatic PE ERR14226266_1.fastq.gz ERR14226266_2.fastq.gz ERR14226266_trimmed_1.fastq.gz ERR14226266_unpaired_1.fastq.gz ERR14226266_trimmed_2.fastq.gz ERR14226266_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  103  trimmomatic PE ERR2930220_1.fastq.gz ERR2930220_2.fastq.gz ERR2930220_trimmed_1.fastq.gz ERR2930220_unpaired_1.fastq.gz ERR2930220_trimmed_2.fastq.gz ERR2930220_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  104  trimmomatic PE ERR2930222_1.fastq.gz ERR2930222_2.fastq.gz ERR2930222_trimmed_1.fastq.gz ERR2930222_unpaired_1.fastq.gz ERR2930222_trimmed_2.fastq.gz ERR2930222_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  105  trimmomatic PE ERR2930218_1.fastq.gz ERR2930218_2.fastq.gz ERR2930218_trimmed_1.fastq.gz ERR2930218_unpaired_1.fastq.gz ERR2930218_trimmed_2.fastq.gz ERR2930218_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  106  trimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262__trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  107  trimmomatic PE ERR14226263_1.fastq.gz ERR14226263_2.fastq.gz ERR14226263_trimmed_1.fastq.gz ERR14226263_unpaired_1.fastq.gz ERR14226263_trimmed_2.fastq.gz ERR14226263_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  108  trimmomatic PE ERR2930221_1.fastq.gz ERR2930221_2.fastq.gz ERR2930221_trimmed_1.fastq.gz ERR2930221_unpaired_1.fastq.gz ERR2930221_trimmed_2.fastq.gz ERR2930221_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  109  trimmomatic PE ERR2930219_1.fastq.gz ERR2930219_2.fastq.gz ERR2930219_trimmed_1.fastq.gz ERR2930219_unpaired_1.fastq.gz ERR2930219_trimmed_2.fastq.gz ERR2930219_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  110  trimmomatic PE ERR14226265_1.fastq.gz ERR14226265_2.fastq.gz ERR14226265_trimmed_1.fastq.gz ERR14226265_unpaired_1.fastq.gz ERR14226265_trimmed_2.fastq.gz ERR14226265_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  111  ls -lh
+  112  byobu
+  113  which byobu
+  114  conda install bioconda::trimmomatic
+  115  trimmomatic 
+  116  wget https://raw.githubusercontent.com/usadellab/Trimmomatic/refs/heads/main/adapters/TruSeq3-PE-2-GGGGG.fa
+  117  more
+  118  ls
+  119  cd FASTQ
+  120  LS
+  121  ls
+  122  rimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262_trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  123  trimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262_trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  124  ls
+  125  rm *trimmed*
+  126  rm *unpaired*
+  127  trimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262_trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  128  byobu
+  129  ssh laird
+  130  byobu
+  131  byobu
+  132  cd STAR
+  133  conda install bioconda::star
+  134  cd STAR
+  135  conda install bioconda ::star
+  136  $ conda update -n base -c conda-forge conda
+  137  conda update -n base -c conda-forge conda
+  138  STAR
+  139  ls
+  140  gunzip Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz 
+  141  STAR --runMode genomeGenerate --runThreadN 16 --genomeDir ~/Human38 --genomeFastaFiles Homo_sapiens.GRCh38.dna.primary_assembly.fa --sjdbGTFfile gencode.human.v49.fixed.gtf --sjdbOverhang 120
+  142  STAR —runMode alignReads —runThreadN 16 —genomeDir Human38 —readFilesIn ERR14226262_trimmed_1.fastq.gz —readFilesIn ERR14226262_trimmed_2.fastq.gz —readFilesCommand zcat —outFileNamePrefix ERR14226262 —outSAMtype BAM Unsorted SortedByCoordinate —quantMode GeneCounts
+  143  byobu
+  144  exit
+  145  ls
+  146  conda activate base
+  147  exit
+  148  trimmomatic PE ERR2930222_1.fastq.gz ERR2930222_2.fastq.gz ERR2930222_trimmed_1.fastq.gz ERR2930222_unpaired_1.fastq.gz ERR2930222_trimmed_2.fastq.gz ERR2930222_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  149  exit
+  150  trimmomatic PE ERR2930221_1.fastq.gz ERR2930221_2.fastq.gz ERR2930221_trimmed_1.fastq.gz ERR2930221_unpaired_1.fastq.gz ERR2930221_trimmed_2.fastq.gz ERR2930221_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  151  exit
+  152  trimmomatic PE ERR2930220_1.fastq.gz ERR2930220_2.fastq.gz ERR2930220_trimmed_1.fastq.gz ERR2930220_unpaired_1.fastq.gz ERR2930220_trimmed_2.fastq.gz ERR2930220_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  153  exit
+  154  trimmomatic PE ERR2930219_1.fastq.gz ERR2930219_2.fastq.gz ERR2930219_trimmed_1.fastq.gz ERR2930219_unpaired_1.fastq.gz ERR2930219_trimmed_2.fastq.gz ERR2930219_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  155  exit
+  156  trimmomatic PE ERR2930218_1.fastq.gz ERR2930218_2.fastq.gz ERR2930218_trimmed_1.fastq.gz ERR2930218_unpaired_1.fastq.gz ERR2930218_trimmed_2.fastq.gz ERR2930218_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  157  exit
+  158  trimmomatic PE ERR2930217_1.fastq.gz ERR2930217_2.fastq.gz ERR2930217_trimmed_1.fastq.gz ERR2930217_unpaired_1.fastq.gz ERR2930217_trimmed_2.fastq.gz ERR2930217_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  159  exit
+  160  wget https://ftp.ebi.ac.uk/pub/databases/gencode/Gencode_human/release_42/gencode.v42.annotation.gtf.gz
+  161  trimmomatic PE ERR14226263_1.fastq.gz ERR14226263_2.fastq.gz ERR14226263_trimmed_1.fastq.gz ERR14226263_unpaired_1.fastq.gz ERR14226263_trimmed_2.fastq.gz ERR14226263_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  162  fastqc ~/reads/trimmed_reads.fastq
+  163  fastq
+  164  fastqc
+  165  FASTQ
+  166  byobu
+  167  cp/tmp/Matt/gencode.human.v49.fixed.gtf
+  168  gencode.human.v49.fixed.gtf
+  169  cp /tmp/Matt/gencode.human.v49.fixed.gtf
+  170  cp /tmp/Matt/gencode.human.v49.fixed.gtf .
+  171  ls
+  172  cp /tmp/Matt/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
+  173  cp /tmp/Matt/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz .
+  174  ls
+  175  STAR --help
+  176  conda install bioconda::star
+  177  STAR --version
+  178  FASTQ
+  179  ls
+  180  ls lh
+  181  ls -lh
+  182  wget https://ftp.ensembl.org/pub/current/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
+  183  fastqc *_trimmed.fastq.gz
+  184  fastqc ERR14226262_trimmed_1.fastq.gz
+  185  ls
+  186  cd FASTQ
+  187  ls
+  188  STAR -—runMode alignReads -—runThreadN 16 -—genomeDir Human38 -—readFilesIn ERR14226262_trimmed_1.fastq.gz -—readFilesIn ERR14226262_trimmed_2.fastq.gz -—readFilesCommand zcat -—outFileNamePrefix ERR14226262 -—outSAMtype BAM Unsorted SortedByCoordinate -—quantMode GeneCounts
+  189  STAR --runMode alignReads -—runThreadN 16 -—genomeDir Human38 -—readFilesIn ERR14226262_trimmed_1.fastq.gz -—readFilesIn ERR14226262_trimmed_2.fastq.gz -—readFilesCommand zcat -—outFileNamePrefix ERR14226262 -—outSAMtype BAM Unsorted SortedByCoordinate -—quantMode GeneCounts
+  190  STAR --runMode alignReads -—runThreadN 16 -—genomeDir Human38 -—readFilesIn ERR14226262_trimmed_1.fastq.gz  -—readFilesIn ERR14226262_trimmed_2.fastq.gz -—readFilesCommand zcat -—outFileNamePrefix ERR14226262 -—outSAMtype BAM Unsorted SortedByCoordinate -—quantMode GeneCounts
+  191  STAR --runMode alignReads --runThreadN 16 --genomeDir Human38 --readFilesIn ERR14226262_trimmed_1.fastq.gz  --readFilesIn ERR14226262_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226262 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  192  STAR --runMode alignReads --runThreadN 16 --genomeDir Human38 --readFilesIn ERR14226262_trimmed_1.fastq.gz --readFilesIn ERR14226262_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226262 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  193  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226262_trimmed_1.fastq.gz --readFilesIn ERR14226262_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226262 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  194  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226262_trimmed_1.fastq.gz ERR14226262_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226262 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  195  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226263_trimmed_1.fastq.gz ERR14226263_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226263 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  196  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226264_trimmed_1.fastq.gz ERR14226264_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226264 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  197  ls
+  198  less ERR14226262ReadsPerGene.out.tab 
+  199  less ERR14226263ReadsPerGene.out.tab 
+  200  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226265_trimmed_1.fastq.gz ERR14226265_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226265 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  201  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226266_trimmed_1.fastq.gz ERR14226266_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226266 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  202  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR14226267_trimmed_1.fastq.gz ERR14226267_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR14226267 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  203  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR2930217_trimmed_1.fastq.gz ERR2930217_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR2930217 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  204  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR2930218_trimmed_1.fastq.gz ERR2930218_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR2930218 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  205  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR2930219_trimmed_1.fastq.gz ERR2930219_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR2930219 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  206  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR2930220_trimmed_1.fastq.gz ERR2930220_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR2930220 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  207  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR2930221_trimmed_1.fastq.gz ERR2930221_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR2930221 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  208  STAR --runMode alignReads --runThreadN 16 --genomeDir ~/Human38 --readFilesIn ERR2930222_trimmed_1.fastq.gz ERR2930222_trimmed_2.fastq.gz --readFilesCommand zcat --outFileNamePrefix ERR2930222 --outSAMtype BAM Unsorted SortedByCoordinate --quantMode GeneCounts
+  209  trimmomatic PE ERR14226262_1.fastq.gz ERR14226262_2.fastq.gz ERR14226262_trimmed_1.fastq.gz ERR14226262_unpaired_1.fastq.gz  ERR14226262_trimmed_2.fastq.gz ERR14226262_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  210  mkdir -p ~/genomes/human_GRCh38
+  211  cd ~/genomes/human_GRCh38
+  212  wget https://ftp.ensembl.org/pub/current/fasta/homo_sapiens/dna/Homo_sapiens.GRCh38.dna.primary_assembly.fa.gz
+  213  trimmomatic PE ERR14226266_1.fastq.gz ERR14226266_2.fastq.gz ERR14226266_trimmed_1.fastq.gz ERR14226266_unpaired_1.fastq.gz ERR14226266_trimmed_2.fastq.gz ERR14226266_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36 
+  214  trimmomatic PE ERR14226267_1.fastq.gz ERR14226267_2.fastq.gz ERR14226267_trimmed_1.fastq.gz ERR14226267_unpaired_1.fastq.gz ERR14226267_trimmed_2.fastq.gz ERR14226267_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  215  trimmomatic PE ERR14226264_1.fastq.gz ERR14226264_2.fastq.gz ERR14226264_trimmed_1.fastq.gz ERR14226264_unpaired_1.fastq.gz ERR14226264_trimmed_2.fastq.gz ERR14226264_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  216  trimmomatic PE ERR14226265_1.fastq.gz ERR14226265_2.fastq.gz ERR14226265_trimmed_1.fastq.gz ERR14226265_unpaired_1.fastq.gz ERR14226265_trimmed_2.fastq.gz ERR14226265_unpaired_2.fastq.gz ILLUMINACLIP:TruSeq3-PE-2-GGGGG.fa:2:30:10:2:True LEADING:3 TRAILING:3 MINLEN:36
+  217  byobu
+  218  conda env list
+  219  cd fas
+  220  cd FASTQ
+  221  byobu
+  222  less ERR14226262ReadsPerGene.out.tab
+  223  cd fastq
+  224  cd
+  225  cd FASTQ
+  226  less ERR14226262ReadsPerGene.out.tab
+  227  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226265Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226265A.counts.txt
+  228  conda activate htseq
+  229  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226265Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226265A.counts.txt
+  230  ls
+  231  cd FASTQ
+  232  ls
+  233  conda activate htseq
+  234  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR2930221Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR2930221.counts.txt
+  235  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226263Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf ERR14226263A.counts.txt
+  236  cd FASTQ
+  237  conda env list
+  238  conda htseq
+  239  conda activate htseq
+  240  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226263Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf ERR14226263A.counts.txt
+  241  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226264Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226264A.counts.txt
+  242  conda activate htseq
+  243  conda deactivate
+  244  conda env list
+  245  conda activate fastqc
+  246  conda deactivate
+  247  ls
+  248  ls lh
+  249  ls -lh
+  250  less ERR14226262ReadsPerGene.out.tab 
+  251  ls
+  252  ls -lh
+  253  ssh laird
+  254  conda env list
+  255  conda create -n htseq
+  256  conda activate htseq
+  257  conda env list
+  258  conda install bioconda::htseq
+  259  htseq-count
+  260  htseq-count -s reverse --max=reads-in-buffer=300000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam
+  261  htseq-count -s reverse --max=reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam gencode.human.v49.fixed.gtf
+  262  htseq-count -s reverse --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam gencode.human.v49.fixed.gtf
+  263  cd FASTQ
+  264  htseq-count -s reverse --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam gencode.human.v49.fixed.gtf
+  265  htseq-count -s reverse --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam gencode.human.v49.fixed.gtff
+  266  htseq-count -s reverse --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam gencode.human.v49.fixed.gtf
+  267  htseq-count -s reverse --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf 
+  268  htseq-count -s reverse --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226262A.counts.txt
+  269  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226262Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226262A.counts.txt
+  270  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226263Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf ERR14226263A.counts.txt
+  271  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226263Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226263A.counts.txt
+  272  conda activate htseq
+  273  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226267Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226267A.counts.txt
+  274  conda activate htseq
+  275  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR2930219Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR2930219.counts.txt
+  276  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226263Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf ERR14226263A.counts.txt
+  277  conda activate htseq
+  278  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR2930220Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR2930220.counts.txt
+  279  conda activate htseq
+  280  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR14226266Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR14226266A.counts.txt
+  281  conda activate htseq
+  282  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR2930218Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR2930218.counts.txt
+  283  conda activate htseq
+  284  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR2930217Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR2930217.counts.txt
+  285  conda activate htseq
+  286  htseq-count -s no --max-reads-in-buffer=3000000000 -t gene ERR2930222Aligned.sortedByCoord.out.bam ~/gencode.human.v49.fixed.gtf > ERR2930222.counts.txt
+  287  byobu
+  288  ls
+  289  cd FASTQ
+  290  ls
+  291  cd base
+  292  conda env list
+  293  pwd
+  294  cd home
+  295  conda activate htseq
+  296  ls
+  297  conda deactivate
+  298  cd
+  299  ls -lh
+  300  cd FASTQ
+  301  ls -lh
+  302  conda activate htseq
+  303  ls -lh
+  304  cd
+  305  ls -lh
+  306  conda deactivate
+  307  pwd
+  308  ls
+  309  cd FASTQ
+  310  ls
+  311  history
+  312  history > history.text
